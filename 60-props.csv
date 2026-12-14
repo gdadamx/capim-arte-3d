@@ -1,0 +1,61 @@
+﻿ID;Lote;Peça;Altura (m);Extensão (m);Forma distintiva;Uso sugerido;Estado
+ARB_A;1;Arbusto largo de margem;0,85;1,95;Duas copas baixas unidas, com um vão lateral;Recuo de barranco;A produzir
+ARB_B;2;Arbusto em meia-lua;0,65;1,65;Centro aberto e braços de alturas diferentes;Contorno de laje;A produzir
+ARB_C;2;Arbusto rasteiro;0,45;2,10;Ramos horizontais com três pontas salientes;Borda de patamar;A produzir
+ARB_D;2;Moita alta de fundo;1,15;1,70;Núcleo alto e dois ombros curtos;Fundo de clareira;A produzir
+ARB_E;2;Arbusto pendente;0,58;1,45;Um lado enraizado e outro em cascata;Beirada de terra;A produzir
+SAM_A;1;Samambaia cheia;0,91;1,63;19 frondes em camadas, reaproveitar a forma R29 A;Sombra de afloramento;Adaptar R29
+SAM_B;2;Samambaia aberta;0,76;2,08;16 frondes em arco baixo, base R29 B;Bolsão largo;Adaptar R29
+SAM_C;2;Samambaia ereta;1,01;1,36;21 frondes com miolo alto, base R29 C;Fenda com solo;Adaptar R29
+SAM_D;2;Samambaia jovem;0,36;0,59;Sete frondes e broto enrolado;Pé de tronco;A produzir
+GRA_A;1;Relva de passagem;0,07;0,21;Cinco lâminas curtas abertas;Orla de trilha;A produzir
+GRA_B;2;Tufo de pasto;0,16;0,34;Centro cheio, folhas desiguais;Pasto;A produzir
+GRA_C;2;Grama penteada;0,13;0,42;Leque inclinado para um lado;Talude suave;A produzir
+GRA_D;2;Grama de fresta;0,12;0,15;Base estreita e pontas divergentes;Junta com terra;A produzir
+GRA_E;2;Relva de estiagem;0,18;0,39;Hastes quebradas e folhas curvadas cor de palha;Pasto seco;A produzir
+ALT_A;1;Capim em arco;0,48;0,66;Folhas externas longas caem de lado;Fundo do pasto;A produzir
+ALT_B;2;Capim em leque;0,58;0,52;Folhas verticais com torção;Recuo de pedra;A produzir
+ALT_C;2;Capim com espigas;0,78;0,64;Duas hastes dominantes e espigas assimétricas;Clareira alta;A produzir
+ALT_D;2;Capim acamado;0,34;0,81;Meio abatido e borda levantada;Limite do campo;A produzir
+FLO_A;1;Margaridas do campo;0,21;0,32;Três flores claras com miolo dourado;Mancha de relva;A produzir
+FLO_B;2;Botões amarelos;0,15;0,23;Cinco hastes curtas e pétalas em copo;Pasto;A produzir
+FLO_C;2;Espigas lilases;0,41;0,27;Duas hastes verticais com flores por níveis;Orla alta;A produzir
+FLO_D;2;Estrelinhas brancas;0,12;0,39;Quatro flores baixas em leque;Borda de laje;A produzir
+FLO_E;2;Campânulas azuis;0,29;0,28;Três sinos pendentes e folhas finas;Recuo sombreado;A produzir
+FLO_F;2;Flor coral silvestre;0,33;0,31;Duas flores abertas e botão lateral;Clareira;A produzir
+TUL_A;1;Tulipa em botão;0,31;0,15;Taça fechada e folhas em lança;Jardim das casas;A produzir
+TUL_B;3;Tulipa aberta;0,45;0,24;Pétalas afastadas, miolo visível de cima;Jardim da vila;A produzir
+TUL_C;3;Tulipa inclinada;0,39;0,22;Haste em curva e uma folha caída;Limite do canteiro;A produzir
+GIR_A;1;Girassol maduro;1,73;0,68;Disco de 36 cm e folhas alternadas;Fundo do jardim;A produzir
+GIR_B;3;Girassol jovem;0,92;0,44;Disco de 20 cm e sépalas salientes;Frente do canteiro;A produzir
+GIR_C;3;Girassol curvado;1,45;0,63;Disco de 32 cm inclinado e costas visíveis;Lateral do jardim;A produzir
+ERV_A;2;Roseta larga;0,21;0,61;Folhas sobrepostas com centro baixo;Pé de pedra;A produzir
+ERV_B;2;Folhagem pendente;0,32;0,73;Folhas dobradas além da base;Beirada com solo;A produzir
+ERV_C;2;Erva lanceolada;0,41;0,42;Miolo compacto e pontas altas;Clareira;A produzir
+ERV_D;2;Trevo de chão;0,15;0,37;Pequenos leques de três folhas em níveis;Solo de pasto;A produzir
+JUN_A;2;Junco verde;0,64;0,41;Feixe vertical com pontas abertas;Beira rasa;A produzir
+JUN_B;2;Taboa baixa;1,00;0,54;Duas inflorescências castanhas desencontradas;Brejo;A produzir
+JUN_C;2;Junco arqueado;0,53;0,63;Feixe aberto com folhas pendendo para a água;Margem baixa;A produzir
+TRO_A;1;Tronco rompido;0,42;2,45;Fratura lascada e dois apoios largos;Borda da clareira;A produzir
+TRO_B;3;Tronco bifurcado;0,54;2,96;Forquilha curta e eixo arqueado;Recuo do pasto;A produzir
+TRO_C;3;Tronco descascado;0,32;1,76;Uma placa de casca destacada e nó exposto;Capim baixo;A produzir
+TRO_D;3;Tronco oco;0,47;1,52;Cavidade rasa com interior fechado e borda desigual;Solo sombreado;A produzir
+TOC_A;3;Toco serrado;0,38;0,56;Corte oblíquo e anéis excêntricos;Jardim;A produzir
+TOC_B;3;Toco partido;0,61;0,71;Três lascas em alturas diferentes;Clareira;A produzir
+TOC_C;3;Toco com raiz;0,28;0,82;Raiz exposta longa e lateral baixa;Talude;A produzir
+GAL_A;3;Galho em forquilha;0,12;0,83;Dois braços de comprimentos distintos;Junto a tronco;A produzir
+GAL_B;3;Galho arqueado;0,14;1,08;Arco raso apoiado nas pontas;Fundo da clareira;A produzir
+GAL_C;3;Graveto lascado;0,06;0,38;Uma ponta partida e dois nós;Solo seco;A produzir
+GAL_D;3;Ramo arrastado;0,09;0,72;Cotovelos curtos e ponta lisa;Faixa de depósito;A produzir
+PED_A;1;Laje pequena;0,17;0,92;Topo amplo, uma quina gasta e base enterrada;Pé de patamar;A produzir
+PED_B;4;Pedra em cunha;0,39;0,71;Uma diagonal dominante e ponta truncada;Encontro de blocos;A produzir
+PED_C;4;Matacão baixo;0,48;0,81;Dorso arredondado com face plana;Limite do pasto;A produzir
+PED_D;4;Pedra partida;0,46;1,08;Dois planos unidos por fratura real parcial;Sopé;A produzir
+PED_E;4;Lasca de encosta;0,27;0,59;Placa inclinada com quina quebrada;Descida curta;A produzir
+PED_F;4;Pedra de margem;0,36;0,76;Base larga, ombro assimétrico e topo polido;Margem sem faixa fixa;A produzir
+SEI_A;4;Seixos achatados;0,09;0,54;Três discos irregulares sobrepostos;Depósito raso;A produzir
+SEI_B;4;Seixos alongados;0,13;0,62;Quatro volumes alinhados em leque;Sopé do barranco;A produzir
+SEI_C;4;Seixo solitário;0,08;0,16;Uma face de apoio e outra gasta;Variação de grupo;A produzir
+FOL_A;3;Folhas em leque;0,04;0,31;Três folhas dobradas por cima de um talo;Base de toco;A produzir
+FOL_B;3;Folhas soltas;0,03;0,44;Cinco recortes espaçados de contorno distinto;Solo seco;A produzir
+FOL_C;3;Folha enrolada;0,07;0,17;Duas folhas de bordas voltadas para cima;Depressão de terra;A produzir

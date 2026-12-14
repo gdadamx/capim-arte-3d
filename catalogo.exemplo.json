@@ -1,0 +1,33 @@
+[
+  {
+    "id": "SAM_A",
+    "origem": "Capiworld R29 A",
+    "arquivo": "referencias/Samambaia-A.glb",
+    "unidade": "m",
+    "eixos": "Y vertical, XZ chÃ£o",
+    "minimo": [
+      -0.8002594709396362,
+      -0.05812748149037361,
+      -0.7922692894935608
+    ],
+    "maximo": [
+      0.8254163861274719,
+      0.9075987935066223,
+      0.7457047700881958
+    ],
+    "dimensoes": [
+      1.6257,
+      0.9657,
+      1.538
+    ],
+    "altura_aparente": 0.9075987935066223,
+    "abaixo_do_pivo": 0.05812748149037361,
+    "pivo": "raiz",
+    "triangulos": 532,
+    "materiais": 1,
+    "alfa": "BLEND",
+    "textura": "referencias/Folhas.png",
+    "colisao": false,
+    "estado": "Exemplo antigo. Adaptar alfa para MASK 0,46 e medir novamente."
+  }
+]

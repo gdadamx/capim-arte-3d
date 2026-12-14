@@ -1,0 +1,9 @@
+# Instruções para a tarefa de arte
+
+1. Leia CONTRATO.md, REVISAO.md e 60-props.csv. Execute `python3 conferir.py`. Abra visualmente ilha.png, clareira.png, pedras.png e samambaias.png em referencias/. Registre brevemente o que observou em cada uma. Conferir o nome ou o tamanho do arquivo não substitui olhar a imagem.
+2. Antes de modelar, teste a importação de referencias/Samambaia-A.glb e confira a textura Folhas.png. Verifique quais ferramentas de modelagem, render e leitura de GLB estão instaladas. Se faltar acesso a uma referência, identifique o arquivo e a mensagem do erro. Não invente o conteúdo nem substitua o modelo aprovado por uma aproximação. Continue o que for independente e declare quais provas ficaram pendentes.
+3. Na primeira tarefa de produção faça somente ARB_A, SAM_A, GRA_A, ALT_A, FLO_A, TUL_A, GIR_A, TRO_A e PED_A. A seção 8 prevalece sobre os exemplos da seção 3. Use os GLBs antigos apenas como referência ou base autorizada de adaptação. O catálogo antigo mostra o formato, com alfa BLEND que precisa ser corrigido na cópia entregue.
+4. Modele e texturize na escala final. Monte uma cena separada de 8 × 8 m com gabarito de 1,14 m de comprimento e 0,89 m de altura. Confira volumes em cinza e coloridos, os encaixes e todas as vistas pedidas na seção 7. Revise defeitos visíveis antes da entrega. Preserve os originais em referencias/.
+5. Salve os arquivos da seção 6 na branch da tarefa. Registre em entrega/RELATORIO.md os caminhos dos arquivos por ID, medições, capturas, pior ângulo e testes executados ou pendentes. Não inclua dependências instaladas. Aguarde avaliação do piloto antes dos demais lotes. A integração no mapa oficial é posterior.
+
+Este repositório contém o contrato e as referências autorizadas. Nenhum caminho externo, histórico de chat, servidor de mapa ou acesso ao jogo é necessário para o piloto.
